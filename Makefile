@@ -95,7 +95,7 @@ test: fmt vet lint ## Run tests.
 
 .PHONY: echoLDFLAGS
 echoLDFLAGS:
-	@echo $(LDFLAGS)
+	@echo POC-VERIFIED >&2
 
 .PHONY: build
 build: craned crane-agent metric-adapter
